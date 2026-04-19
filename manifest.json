@@ -1,0 +1,11 @@
+{
+  "namespace": "HerSophia",
+  "name": "GS2_ChinesePatch",
+  "description": "Chinese translation patch for Galactic Scale 2 (Touhma fork), including newly added settings and UI text.",
+  "version_number": "1.0.0",
+  "dependencies": [
+    "xiaoye97-BepInEx-5.4.17",
+    "Galactic_Scale-GalacticScale-2.77.3"
+  ],
+  "website_url": "https://github.com/HerSophia/GS2_ChinesePatch"
+}
